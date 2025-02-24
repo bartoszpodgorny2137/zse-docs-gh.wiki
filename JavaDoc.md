@@ -12,4 +12,5 @@ javadoc [packages|source-files] [options][@files]
 javadoc MojaKlasa.java
 javadoc *.java
 
-##Użycie
+## Wynik
+![Zdjęcie wykonania](https://i.imgur.com/FyThZQD.png)
