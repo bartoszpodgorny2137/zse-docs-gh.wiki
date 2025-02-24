@@ -1,5 +1,5 @@
 # Narzędzie Sphinx
-**Link:**[SphinxDocumentation](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
+**Link:** [SphinxDocumentation](https://www.sphinx-doc.org/en/master/usage/quickstart.html)
 
 ## Instalacja
 To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip przez społeczność Python'a
